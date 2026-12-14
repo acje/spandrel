@@ -37,10 +37,9 @@
 #     - ~/work-planning   # Work planning repo
 
 backup:
-  enabled: false
-
+    enabled: false
 export:
-  auto: false
+    auto: false
 # import:
 #   path: issues.jsonl
 
@@ -53,5 +52,8 @@ export:
 # Secret keys (stored in this file but prefer env vars to avoid git exposure):
 # - linear.api_key  → use LINEAR_API_KEY env var instead
 # - github.token    → use GITHUB_TOKEN env var instead
-
-sync.remote: "git+https://github.com/acje/spandrel.git"
+dolt.local-only: true
+import.auto: false
+no-push: true
+sync:
+    remote: "git+https://github.com/acje/spandrel.git"
