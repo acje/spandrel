@@ -55,5 +55,3 @@ export:
 dolt.local-only: true
 import.auto: false
 no-push: true
-sync:
-    remote: "git+https://github.com/acje/spandrel.git"
